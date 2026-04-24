@@ -18,14 +18,20 @@ The hyperparameter **λ (lambda)** controls the sparsity-accuracy tradeoff. High
 
 
 self_pruning_nn/
-├── data.py          # CIFAR-10 data loading
-├── model.py         # PrunableLinear layer + SelfPruningNet
-├── train.py         # Training loop with lambda schedule
-├── evaluate.py      # Accuracy, sparsity, and gate distribution plot
-├── main.py          # Runs all lambda experiments and prints summary
-├── report.md        # Analysis and results
-└── gate_dist_lambda_*.png  # Gate distribution plots (generated on run)
 
+├── data.py          # CIFAR-10 data loading
+
+├── model.py         # PrunableLinear layer + SelfPruningNet
+
+├── train.py         # Training loop with lambda schedule
+
+├── evaluate.py      # Accuracy, sparsity, and gate distribution plot
+
+├── main.py          # Runs all lambda experiments and prints summary
+
+├── report.md        # Analysis and results
+
+└── gate_dist_lambda_*.png  # Gate distribution plots (generated on run)
 
 ## Setup
 
